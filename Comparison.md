@@ -50,9 +50,9 @@ Write the full path from the top of `patients.json` to one nested value, and the
 
 | Student | Path | Value |
 | --- | --- | --- |
-| Student A | clinic.patients[1].contact.preferredLanguage | "English" |
-| Student B | clinic.patients[0].observations[1].value | 39.1 |
-| Student B | clinic.patients[0].allergies[1] | "latex" |
+| Ben Woodward| clinic.patients[1].contact.preferredLanguage | "English" |
+| Nawapat Limpitsatien | clinic.patients[0].observations[1].value | 39.1 |
+| Nawapat Limpitsatien | clinic.patients[0].allergies[1] | "latex" |
 
 ## 6. Which format would you choose?
 
