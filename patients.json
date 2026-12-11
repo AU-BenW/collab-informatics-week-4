@@ -14,7 +14,7 @@
         },
         "allergies": ["penicillin", "latex"],
         "observations": [
-          { "code": "HR", "value": 118, "unit": "bpm" }
+          { "code": "HR", "value": 118, "unit": "bpm" },
           { "code": "TEMP", "value": 39.1, "unit": "°C" }
         ]
     
