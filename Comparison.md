@@ -32,7 +32,15 @@ ___
 
 ## 4. Special characters
 
-In Week 3 you had to write `&amp;` for the ampersand in "Sepsis & dehydration". What does JSON need for the same text? Which characters must be escaped inside a JSON string?
+In Week 3 you had to write `&amp;` for the ampersand in "Sepsis & dehydration". What does JSON need for the same text? Which characters must be escaped inside a JSON string? 
+
+JSON needs nothing special for the &. You can write "Sepsis & dehydration" exactly as it is. 
+
+Characters that must be escaped inside a JSON string:
+
+the double quote " "
+the backslash \ \
+control characters (\n) or (\t)
 
 ___
 
@@ -42,12 +50,13 @@ Write the full path from the top of `patients.json` to one nested value, and the
 
 | Student | Path | Value |
 | --- | --- | --- |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
+| Student A | clinic.patients[1].contact.preferredLanguage | "English" |
+| Student B | clinic.patients[0].observations[1].value | 39.1 |
+| Student B | clinic.patients[0].allergies[1] | "latex" |
 
 ## 6. Which format would you choose?
 
 In one or two sentences: when would your team pick JSON, and when would you still pick XML?
 
+We choose JSON for web apps because it is shorter, works easily with JavaScript, and requires no escaping, While XML is better when comments, attributes, strict validation, or older system compatibility are needed.
 ___
